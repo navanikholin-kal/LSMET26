@@ -6,8 +6,7 @@
 * [Table des matières](https://git-scm.com/docs)
 
 ## Créer un dépôt
-La commande git init initialise un dépôt git
-La commande git clone effectue une copie d’un dépôt existant
+La commande git init initialise un dépôt git. La commande git clone effectue une copie d’un dépôt existant
 
 ## Enregistrer les modifications pour la validation
 
